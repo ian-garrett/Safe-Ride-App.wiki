@@ -1,9 +1,12 @@
-Welcome to the Safe-Ride-App wiki!
+# Welcome to the Safe-Ride-App wiki!
 
-This Saturday we will be having our own little hackathon where we iron out the gritty details of our implementation. Check back in later for more!
+## Summary
 
-UPDATE (4/20):
-The project is near completion. At the least, by Friday, we hope to get the dispatcher page updating it's ride list without needing to refresh the page. Also, we want to make some python scripts to assist in creating dispatcher accounts and presenting ride history information (maybe some cool informatics if we have time). 
+Team: Zoe Olson, Ian Garrett, Jake Lin
 
-Here is our UI mockup https://uo.mybalsamiq.com/projects/saferide/grid
+Concept: We are building a web & mobile-compatible application to optimize the ride request process for a ride service, called SafeRide, at the University of Oregon. Students will be able to request a ride via the application, and dispatchers coordinate will be able to coordinate requests using the app. 
+
+Key Milestones & Completion Dates: Assign responsibility (4/1), Finalize front end & back end stack (4/2), Complete front end mockup (4/4), Set up MongoDB Server (4/6), Finish Front End (4/10), Front end back end interaction (4/14), Fix bugs & Add Extras (4/20).
+
+
 
