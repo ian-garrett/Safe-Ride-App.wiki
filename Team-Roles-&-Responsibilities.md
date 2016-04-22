@@ -1,3 +1,3 @@
 # Responsibility Assignment
 
-![picture](http://i63.tinypic.com/2zrkt5c.png)
+![picture](http://i66.tinypic.com/28mgu83.png)
