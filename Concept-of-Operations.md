@@ -12,3 +12,7 @@ Audience for this application include University of Oregon students and employee
 * Users submit a ride request and dispatchers approve or deny the request
 * Once a ride is completed, dispatchers mark the ride as completed and it no longer appears on the dispatcher page. 
 * If a student does not show up for his or her ride at the appropriate time, a strike is issued against the user, and rides can no longer be requested. 
+
+### Risks & Mitigation Strategies
+
+![risks](http://i67.tinypic.com/2iuc6j5.png)
