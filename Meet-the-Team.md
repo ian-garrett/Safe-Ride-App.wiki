@@ -5,7 +5,7 @@ full stack Jedi Master. I want to work on web applications
 at a big city startup upon graduation.
 
 # Zoe Olson
-![zoe](http://i64.tinypic.com/2mnrr49.png)
+![zoe](http://i66.tinypic.com/121rakn.png)
 
 A mathematics and CS student at the University of Oregon.
 A planner who likes designing web apps & front end dev work.
