@@ -1,5 +1,5 @@
 # Ian Garrett
-
+![ian](http://i63.tinypic.com/2njc1n9.png)
 As full stack padawan, I aspire to one day become a fully fledged   
 full stack Jedi Master. I want to work on web applications    
 at a big city startup upon graduation.
