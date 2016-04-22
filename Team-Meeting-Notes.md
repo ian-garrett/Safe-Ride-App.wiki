@@ -13,3 +13,4 @@ Team Meetings occur bi-weekly during the workweek, and once during the weekend.
 9.  (4/17) Style editing//front end. Decided to hardcode login verification into dispatcher page for presentation and time constraint purposes. 
 10.  (4/19) Separate request and dispatch pages. Formatting of dispatch page.
 11.  (4/20) The project is near completion. At the least, by Friday, we hope to get the dispatcher page updating it's ride list without needing to refresh the page. Also, we want to make some python scripts to assist in creating dispatcher accounts and presenting ride history information (maybe some cool informatics if we have time). 
+12.  (4/21) Fix remaining bugs
