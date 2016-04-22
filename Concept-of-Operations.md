@@ -6,9 +6,9 @@ SafeRide is a ride service for University of Oregon students. The service aims t
 Audience for this application include University of Oregon students and employees (dispatchers).
 
 ### Details
--SafeRide optimization will be done through a web application
--The web app will be mobile compatible because its designed with bootstrap
--There will be a general (landing) page for all users to see & a version of the page only viewable by dispatchers.
--Users submit a ride request and dispatchers approve or deny the request
--Once a ride is completed, dispatchers mark the ride as completed and it no longer appears on the dispatcher page. 
--If a student does not show up for his or her ride at the appropriate time, a strike is issued against the user, and rides can no longer be requested. 
+*SafeRide optimization will be done through a web application
+*The web app will be mobile compatible because its designed with bootstrap
+*There will be a general (landing) page for all users to see & a version of the page only viewable by dispatchers.
+*Users submit a ride request and dispatchers approve or deny the request
+*Once a ride is completed, dispatchers mark the ride as completed and it no longer appears on the dispatcher page. 
+*If a student does not show up for his or her ride at the appropriate time, a strike is issued against the user, and rides can no longer be requested. 
