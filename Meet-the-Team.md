@@ -9,7 +9,7 @@ at a big city startup upon graduation.
 ![zoe](http://i66.tinypic.com/121rakn.png)
 
 A mathematics and CS student at the University of Oregon.
-A planner who likes designing web apps & front end dev work.
+A planner who likes designing web apps!
 
 # Jake Lin 
 ![jake](http://i67.tinypic.com/2iu6b76.jpg)
